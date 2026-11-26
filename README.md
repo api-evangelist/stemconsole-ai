@@ -1,4 +1,4 @@
-# stemconsole-ai
+# StemConsole
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-stemconsole-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://stemconsole.ai/
+StemConsole provides a browser‑based AI stem splitter and practice room for musicians. Built by mixing engineer Dan Murtagh in Melbourne, it lets users isolate vocals, drums, bass, guitar, piano and other stems, offering free basic splits and a paid Pro tier with higher quality WAV downloads, more stems, and tempo/key tools. The service runs on dedicated GPU servers and does not use uploaded audio to train models.
+
+**Areas:** Audio · AI · Music · StemSplitting · WebApp
+
+## StemConsole on APIs.io
+
+Everything profiled for StemConsole is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stemconsole-ai/](https://apis.io/providers/stemconsole-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [StemConsole Batches API](https://apis.io/apis/stemconsole-ai/stemconsole-ai-batches-api/) — The Batches API from StemConsole — 1 operation(s) for batches.
+- [StemConsole Health API](https://apis.io/apis/stemconsole-ai/stemconsole-ai-health-api/) — The Health API from StemConsole — 1 operation(s) for health.
+- [StemConsole Me API](https://apis.io/apis/stemconsole-ai/stemconsole-ai-me-api/) — The Me API from StemConsole — 1 operation(s) for me.
+- [StemConsole Setlists API](https://apis.io/apis/stemconsole-ai/stemconsole-ai-setlists-api/) — The Setlists API from StemConsole — 2 operation(s) for setlists.
+- [StemConsole Splits API](https://apis.io/apis/stemconsole-ai/stemconsole-ai-splits-api/) — The Splits API from StemConsole — 3 operation(s) for splits.
+- [StemConsole Uploads API](https://apis.io/apis/stemconsole-ai/stemconsole-ai-uploads-api/) — The Uploads API from StemConsole — 2 operation(s) for uploads.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [StemConsole Agentic Access](https://apis.io/agentic-access/stemconsole-ai/stemconsole-ai-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [ApiBatchReq](https://apis.io/schemas/stemconsole-ai/stemconsole-ai-api-batch-req/)
+- [ApiRenameReq](https://apis.io/schemas/stemconsole-ai/stemconsole-ai-api-rename-req/)
+- [ApiSetlistReq](https://apis.io/schemas/stemconsole-ai/stemconsole-ai-api-setlist-req/)
+- [ApiUploadDone](https://apis.io/schemas/stemconsole-ai/stemconsole-ai-api-upload-done/)
+- [ApiUploadReq](https://apis.io/schemas/stemconsole-ai/stemconsole-ai-api-upload-req/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Stemconsole Ai Context](https://apis.io/jsonld/stemconsole-ai/stemconsole-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [StemConsole API Rules](https://apis.io/rules/stemconsole-ai/stemconsole-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [StemConsole Authentication](https://apis.io/security/stemconsole-ai/stemconsole-ai-authentication/)
+- [StemConsole Domain Security](https://apis.io/security/stemconsole-ai/stemconsole-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [StemConsole Plans Pricing](https://apis.io/plans/stemconsole-ai/stemconsole-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://stemconsole.ai/)
+- [Documentation](https://stemconsole.ai/about/)
+- [API reference](https://stemconsole.ai/developers/)
+- [Pricing](https://stemconsole.ai/)
+- [Blog](https://stemconsole.ai/blog/)
+- [Terms of service](https://stemconsole.ai/terms/)
+- [Privacy policy](https://stemconsole.ai/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 48.5** — developing · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 55.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 48.5 |
+
+**Agent readiness 66.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stemconsole-ai/](https://apis.io/providers/stemconsole-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for StemConsole: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stemconsole-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
